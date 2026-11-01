@@ -5,4 +5,7 @@ vim.pack.add({
     { src = "https://github.com/ibhagwan/fzf-lua" },
     { src = "https://github.com/windwp/nvim-autopairs" },
     { src = 'https://github.com/nanotee/zoxide.vim' },
+    { src = "https://github.com/ellisonleao/gruvbox.nvim" },
 }, { load = true })
+
+vim.cmd.colorscheme("gruvbox")
