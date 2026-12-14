@@ -1,66 +1,25 @@
 {
   "$schema": "https://opencode.ai/config.json",
   "provider": {
-    "bailian-token-plan-personal": {
-      "type": "openai",
-      "name": "QwenCloud",
+    "deepseek": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "DeepSeek",
       "options": {
-        "baseURL": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
-        "apiKey": "",
-        "cacheControl": true
+        "baseURL": "https://api.deepseek.com/v1",
+        "apiKey": ""
       },
       "models": {
-        "qwen3.8-max": {
-          "name": "qwen3.8-max",
-          "contextWindow": 983616,
-          "maxOutputTokens": 131072,
-          "options": {
-            "temperature": 0.7
-          }
+        "deepseek-v4-pro": {
+          "name": "DeepSeek V4 Pro"
         },
-        "qwen3.8-max-preview": {
-          "name": "qwen3.8-max-preview",
-          "contextWindow": 983616,
-          "maxOutputTokens": 131072,
-          "options": {
-            "temperature": 0.6
-          }
+        "deepseek-v4-flash": {
+          "name": "DeepSeek V4 Flash"
         },
-        "qwen3.7-max": {
-          "name": "qwen3.7-max",
-          "options": {
-            "temperature": 0.7
-          }
+        "deepseek-v4-flash-vision-exp": {
+          "name": "DeepSeek V4 Flash Vision (Exp)"
         },
-        "qwen3.7-plus": {
-          "name": "qwen3.7-plus",
-          "modalities": {
-            "input": ["text", "image"],
-            "output": ["text"]
-          },
-          "options": {
-            "temperature": 0.7
-          }
-        },
-        "qwen3.6-plus": {
-          "name": "qwen3.6-plus",
-          "modalities": {
-            "input": ["text", "image"],
-            "output": ["text"]
-          },
-          "options": {
-            "temperature": 0.7
-          }
-        },
-        "qwen3.6-flash": {
-          "name": "qwen3.6-flash",
-          "modalities": {
-            "input": ["text", "image"],
-            "output": ["text"]
-          },
-          "options": {
-            "temperature": 0.7
-          }
+        "deepseek-flash": {
+          "name": "DeepSeek Flash"
         }
       }
     }
