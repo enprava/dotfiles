@@ -18,6 +18,7 @@ image/webp=feh.desktop
 text/xml=nvim.desktop
 text/plain=nvim.desktop
 x-scheme-handler/chromium=chromium.desktop
+x-scheme-handler/terminal=Alacritty.desktop
 application/x-zerosize=nvim.desktop
 application/x-compress=nvim.desktop
 application/octet-stream=nvim.desktop

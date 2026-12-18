@@ -102,6 +102,7 @@ alias cd=z
 alias c=clear
 alias v=nvim
 alias layout="setxkbmap -layout us -variant altgr-intl"
+alias f=fastfetch
 # Diffstatic and git integration
 git() {
     case "$1" in
